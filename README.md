@@ -11,6 +11,14 @@ see [sth2258/anylist-desktop](https://github.com/sth2258/anylist-desktop).
 brew install --cask sth2258/tap/anylist
 ```
 
+On Homebrew 7+, if you see "Refusing to load cask ... from untrusted tap":
+
+```bash
+brew tap sth2258/tap
+brew trust sth2258/tap
+brew install --cask anylist
+```
+
 The app is unsigned / not notarized, so the cask removes the macOS quarantine
 flag after install so Gatekeeper allows it to run. Apple Silicon only.
 
