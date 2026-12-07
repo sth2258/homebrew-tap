@@ -1,6 +1,6 @@
 cask "anylist" do
-  version "0.1.2"
-  sha256 "274aa19d80be4bf0aa146d77ae649683c1921b1c6a4ca4e85dc790d8fa7c5aa2"
+  version "0.1.3"
+  sha256 "0f9ba3254f39e13e6e5ebc44315dd054a169146fbf0850afe507552276f6e6de"
 
   url "https://github.com/sth2258/anylist-desktop/releases/download/v#{version}/AnyList-#{version}-arm64.dmg"
   name "AnyList"
