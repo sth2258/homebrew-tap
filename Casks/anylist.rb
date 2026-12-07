@@ -1,6 +1,6 @@
 cask "anylist" do
-  version "0.1.1"
-  sha256 "d0eaceb79073db522957f7de716c9f9668429bae58c2d9783a93f5b7648406a1"
+  version "0.1.2"
+  sha256 "274aa19d80be4bf0aa146d77ae649683c1921b1c6a4ca4e85dc790d8fa7c5aa2"
 
   url "https://github.com/sth2258/anylist-desktop/releases/download/v#{version}/AnyList-#{version}-arm64.dmg"
   name "AnyList"
@@ -12,7 +12,7 @@ cask "anylist" do
 
   app "AnyList.app"
 
-  # The app is not notarized (built without an Apple Developer ID), so remove the
+  # The app is ad-hoc signed but not notarized (no Apple Developer ID), so remove the
   # quarantine attribute after install to keep Gatekeeper from blocking it.
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/AnyList.app"]
